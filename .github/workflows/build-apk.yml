@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Extract project ZIP
         run: |
-          unzip -o "GalaxySmartCareX_v4.0.0_GodMode.zip"
+          unzip -o "GalaxySmartCareX_v5.0.0_APEX.zip"
           cp -r GalaxySmartCareX/. .
       - uses: actions/setup-java@v4
         with:
